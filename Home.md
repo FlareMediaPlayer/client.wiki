@@ -9,6 +9,8 @@ Welcome to the client wiki!
 
 -frederik
 
+--Device
+
 -Jens
 
 --Buffer
