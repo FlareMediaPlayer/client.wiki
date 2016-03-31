@@ -9,6 +9,8 @@ Welcome to the client wiki!
 
 -Jens
 
+--Buffer
+
 ## TODO
 -Receive Data and parse as json
 
