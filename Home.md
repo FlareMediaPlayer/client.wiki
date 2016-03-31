@@ -1,5 +1,13 @@
 Welcome to the client wiki!
 
+##Team
+-Brian
+
+-Ankit
+
+-frederik
+
+-Jens
 
 ## TODO
 -Receive Data and parse as json
